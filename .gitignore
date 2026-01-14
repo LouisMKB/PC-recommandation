@@ -1,0 +1,12 @@
+venv/
+monenv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+data/features/*
+*.csv
+*.parquet
+.env
+Pourquoi.txt
+READMEFalse.md
