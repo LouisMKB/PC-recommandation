@@ -17,7 +17,8 @@ This repository corresponds to **Version 1 (V1)** of the project: a very basic b
 
 ### ✅ Data Pipeline
 
-* Steam games dataset [Kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)
+* Steam games dataset [Kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)  (You'll have to downloaded manually the csv files and name it games)
+
 * Data cleaning and preprocessing
 * Feature engineering (reviews, price filtering, tags normalization)
 
@@ -62,7 +63,7 @@ PC_recommendation/
 │   └── app.py               # Streamlit application
 │
 ├── data/
-│   └── games.csv            # Steam games dataset
+│   └── games.csv            # Steam games dataset that you manually downloaded
 │
 ├── src/
 │   ├── preprocessing.py     # Data cleaning & feature engineering
@@ -119,7 +120,7 @@ streamlit run app/app.py
 
 ## ⚠️ Known Limitations (V1)
 
-
+* Dataset manually downloaded for it to work
 * Static dataset (no real-time price or review updates)
 * Steam-only data
 * Recommendations only based of tags
@@ -133,7 +134,7 @@ These limitations are intentional and addressed in future versions.
 
 Planned improvements:
 
-*  Search by game name
+* Search by game name
 * Popular games & more statistics of games
 * Game images and improved UI
 * User profiles via Steam ID (API)
